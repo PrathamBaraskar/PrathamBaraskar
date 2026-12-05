@@ -1,0 +1,180 @@
+- generic [ref=f18e2]:
+  - generic [ref=f18e3]:
+    - link "Skip to content" [ref=f18e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=f18e9]:
+      - heading "Navigation Menu" [level=2] [ref=f18e10]
+      - generic [ref=f18e11]:
+        - link "Homepage" [ref=f18e14] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f18e17]:
+          - navigation "Global" [ref=f18e18]:
+            - list [ref=f18e19]:
+              - listitem [ref=f18e20]:
+                - button "Products" [ref=f18e22] [cursor=pointer]
+              - listitem [ref=f18e25]:
+                - button "Developers" [ref=f18e27] [cursor=pointer]
+              - listitem [ref=f18e30]:
+                - button "Businesses" [ref=f18e32] [cursor=pointer]
+              - listitem [ref=f18e35]:
+                - button "Resources" [ref=f18e37] [cursor=pointer]
+              - listitem [ref=f18e40]:
+                - link "Pricing" [ref=f18e41] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+          - generic [ref=f18e42]:
+            - button "Search or jump to, type / to search" [ref=f18e44] [cursor=pointer]
+            - generic [ref=f18e50]:
+              - link "Sign in" [ref=f18e52] [cursor=pointer]:
+                - /url: /login?return_to=https%3A%2F%2Fgithub.com%2FPrathamBaraskar%2FPrathamBaraskar%2Fblob%2Fmain%2FREADME.md
+              - link "Sign up" [ref=f18e55] [cursor=pointer]:
+                - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fblob%2Fshow&source=header-repo&source_repo=PrathamBaraskar%2FPrathamBaraskar
+              - button "Appearance settings" [ref=f18e58] [cursor=pointer]
+  - main [ref=f18e65]:
+    - generic "Global navigation menu" [ref=f18e68]:
+      - navigation "Breadcrumbs" [ref=f18e71]:
+        - list [ref=f18e72]:
+          - listitem [ref=f18e73]:
+            - link "PrathamBaraskar" [ref=f18e74] [cursor=pointer]:
+              - /url: /PrathamBaraskar
+          - listitem [ref=f18e76]:
+            - link "PrathamBaraskar" [ref=f18e77] [cursor=pointer]:
+              - /url: /PrathamBaraskar/PrathamBaraskar
+      - heading "Repository navigation" [level=2] [ref=f18e80]
+      - navigation "Repository" [ref=f18e81]:
+        - list [ref=f18e82]:
+          - listitem [ref=f18e83]:
+            - link "Code" [ref=f18e84] [cursor=pointer]:
+              - /url: /PrathamBaraskar/PrathamBaraskar
+          - listitem [ref=f18e89]:
+            - link "Issues" [ref=f18e90] [cursor=pointer]:
+              - /url: /PrathamBaraskar/PrathamBaraskar/issues
+          - listitem [ref=f18e96]:
+            - link "Pull requests" [ref=f18e97] [cursor=pointer]:
+              - /url: /PrathamBaraskar/PrathamBaraskar/pulls
+          - listitem [ref=f18e102]:
+            - link "Actions" [ref=f18e103] [cursor=pointer]:
+              - /url: /PrathamBaraskar/PrathamBaraskar/actions
+          - listitem [ref=f18e108]:
+            - link "Projects" [ref=f18e109] [cursor=pointer]:
+              - /url: /PrathamBaraskar/PrathamBaraskar/projects
+          - listitem [ref=f18e114]:
+            - link "Security and quality" [ref=f18e115] [cursor=pointer]:
+              - /url: /PrathamBaraskar/PrathamBaraskar/security
+          - listitem [ref=f18e120]:
+            - link "Insights" [ref=f18e121] [cursor=pointer]:
+              - /url: /PrathamBaraskar/PrathamBaraskar/pulse
+    - generic [ref=f18e133]:
+      - generic [ref=f18e135]:
+        - generic [ref=f18e138]:
+          - generic [ref=f18e139]:
+            - generic [ref=f18e140]:
+              - heading "Collapse file tree" [level=2] [ref=f18e141]:
+                - button "Collapse file tree" [expanded] [ref=f18e142] [cursor=pointer]
+              - heading "Files" [level=2] [ref=f18e146]
+            - generic [ref=f18e147]:
+              - button "main branch" [ref=f18e149] [cursor=pointer]:
+                - generic [ref=f18e150]: main
+              - button "Search this repository (forward slash)" [ref=f18e155] [cursor=pointer]
+          - combobox "Go to file" [ref=f18e163]
+          - navigation "File Tree Navigation" [ref=f18e169]:
+            - tree "Files" [ref=f18e171]:
+              - treeitem ".github" [level=1] [ref=f18e172]
+              - treeitem "README.md" [level=1] [ref=f18e184]
+        - slider "Draggable pane splitter" [ref=f18e193]
+      - generic [ref=f18e196]:
+        - generic [ref=f18e200]:
+          - generic [ref=f18e202]:
+            - navigation "Breadcrumbs" [ref=f18e203]:
+              - heading "Breadcrumbs" [level=2] [ref=f18e204]
+              - list [ref=f18e205]:
+                - listitem [ref=f18e206]:
+                  - link "PrathamBaraskar" [ref=f18e207] [cursor=pointer]:
+                    - /url: /PrathamBaraskar/PrathamBaraskar/tree/main
+            - generic [ref=f18e208]:
+              - text: /
+              - heading "README.md" [level=1] [ref=f18e209]
+            - button "Copy path" [ref=f18e210] [cursor=pointer]
+          - button "More file actions" [ref=f18e217] [cursor=pointer]
+        - generic [ref=f18e220]:
+          - generic [ref=f18e222]:
+            - heading "Latest commit" [level=2] [ref=f18e223]
+            - generic [ref=f18e224]:
+              - generic [ref=f18e226]:
+                - link [ref=f18e227] [cursor=pointer]:
+                  - /url: /PrathamBaraskar
+                  - img "PrathamBaraskar" [ref=f18e228]
+                - link "commits by PrathamBaraskar" [ref=f18e229] [cursor=pointer]:
+                  - /url: /PrathamBaraskar/PrathamBaraskar/commits?author=PrathamBaraskar
+                  - text: PrathamBaraskar
+              - generic [ref=f18e230]:
+                - link "Revise README for improved clarity and content" [ref=f18e233] [cursor=pointer]:
+                  - /url: /PrathamBaraskar/PrathamBaraskar/commit/7faee7fd0275af1d437f39ebb998e8dc531d58be
+                - button "Open commit details" [ref=f18e234] [cursor=pointer]
+            - generic [ref=f18e237]:
+              - generic [ref=f18e239]:
+                - link "Commit 7faee7f" [ref=f18e240] [cursor=pointer]:
+                  - /url: /PrathamBaraskar/PrathamBaraskar/commit/7faee7fd0275af1d437f39ebb998e8dc531d58be
+                  - text: 7faee7f
+                - text: ·
+                - generic "Dec 5, 2026, 3:37 PM GMT+5:30" [ref=f18e241]: 7 minutes ago
+              - generic [ref=f18e242]:
+                - heading "History" [level=2] [ref=f18e243]
+                - link "History" [ref=f18e244] [cursor=pointer]:
+                  - /url: /PrathamBaraskar/PrathamBaraskar/commits/main/README.md
+          - generic [ref=f18e248]:
+            - generic "8.87 KB" [ref=f18e252]: 187 lines (145 loc) · 8.87 KB
+            - generic [ref=f18e254]:
+              - heading "File metadata and controls" [level=2] [ref=f18e255]
+              - list "File view" [ref=f18e257]:
+                - listitem [ref=f18e258]:
+                  - button "Preview" [pressed] [ref=f18e259] [cursor=pointer]
+                - listitem [ref=f18e262]:
+                  - button "Code" [ref=f18e263] [cursor=pointer]
+                - listitem [ref=f18e266]:
+                  - button "Blame" [ref=f18e267] [cursor=pointer]
+              - generic [ref=f18e271]:
+                - generic [ref=f18e272]:
+                  - link "Raw" [ref=f18e274] [cursor=pointer]:
+                    - /url: https://github.com/PrathamBaraskar/PrathamBaraskar/raw/refs/heads/main/README.md
+                  - button "Copy raw file" [ref=f18e278] [cursor=pointer]
+                  - button "Download raw file" [ref=f18e283] [cursor=pointer]
+                - generic [ref=f18e287]:
+                  - button "You must be signed in to make or propose changes" [disabled] [ref=f18e289]
+                  - button "More edit options" [ref=f18e293] [cursor=pointer]
+            - region "README.md" [ref=f18e297]:
+              - article [ref=f18e299]:
+                - paragraph [ref=f18e300]:
+                  - link [ref=f18e301] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/5524c70545c327b4427f28eac796321379fffb65996281a366c5c2fa9bb4d8f1/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f746578743d48657925323045766572796f6e6521253230f09f95b9efb88f26616e696d6174696f6e3d66616465496e26747970653d776176696e6726636f6c6f723d6772616469656e74266865696768743d31323026666f6e7453697a653d343026666f6e74416c69676e593d3335
+                - paragraph [ref=f18e303]:
+                  - link [ref=f18e304] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/7caa4cfe9e63a41a71051663a84c44f2347a85fa37c29085bcfdabc5453b8fee/68747470733a2f2f726561646d652d747970696e672d7376672e6865726f6b756170702e636f6d3f666f6e743d466972612b436f64652673697a653d3232266475726174696f6e3d333030302670617573653d3130303026636f6c6f723d3030443446462663656e7465723d74727565267643656e7465723d747275652677696474683d363030266c696e65733d41492b456e67696e6565722b2537432b47656e657261746976652b41492b4275696c6465723b5241472b53797374656d732b2537432b4167656e7469632b576f726b666c6f77733b4d756c74692d4d6f64616c2b436f6d70757465722b566973696f6e3b507974686f6e2b2537432b4c616e67436861696e2b2537432b5079546f726368
+                    - img "Typing SVG" [ref=f18e305]
+                - paragraph [ref=f18e306]:
+                  - link [ref=f18e307] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/prathambaraskar
+                    - img "LinkedIn" [ref=f18e308]
+                  - link [ref=f18e309] [cursor=pointer]:
+                    - /url: mailto:prathambaraskar1234@gmail.com
+                    - img "Email" [ref=f18e310]
+                  - link [ref=f18e311] [cursor=pointer]:
+                    - /url: https://github.com/PrathamBaraskar
+                    - img "GitHub" [ref=f18e312]
+                  - link [ref=f18e313] [cursor=pointer]:
+                    - /url: https://ieeexplore.ieee.org/document/11794238
+                    - img "IEEE Publication" [ref=f18e314]
+                - paragraph [ref=f18e315]:
+                  - generic [ref=f18e316]:
+                    - generic:
+                      - link:
+                        - /url: https://camo.githubusercontent.com/a92d2d0ae875fa6d9cc4e033d95e5374776f2ef9bb5f7862b49efa8a5bda2013/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f76312e59326c6b505463354d4749334e6a4578634735794e32673264334a3261575636654842715a3252335a33463559335a3464334a3261575636654842715a3252335a33463559772e676966
+                      - button
+                - separator [ref=f18e317]
+                - generic [ref=f18e318]:
+                  - 'heading "🧾 ```yaml" [level=2] [ref=f18e319]'
+                  - 'link "Permalink: 🧾 ```yaml" [ref=f18e320] [cursor=pointer]':
+                    - /url: "#-yaml"
+                - paragraph [ref=f18e323]: "About Me: name: \"Pratham Baraskar\" role: \"AI Engineer\" location: \"Mumbai, Maharashtra, India\" education: \"B.Tech in AI & Data Science (CGPA: 7.94/10)\" college: \"Shah and Anchor Kutchhi Engineering College\" graduation: \"2022 - 2026\" currently_building: \"Agentic AI systems with tool-calling & RAG\" research_interests: [\"Multi-modal Face Anti-Spoofing\", \"Retrieval-Augmented Generation\", \"Agentic Workflows\", \"LLM Applications\"] fun_fact: \"Published IEEE paper on two-stage cascading framework for face anti-spoofing\""
+                - generic [ref=f18e324]:
+                  - code [ref=f18e326]: "--- ## 🚀 **Featured Projects** ### 🤖 [Agentic AI Assistant](https://github.com/PrathamBaraskar/agentic-assistant) > **A professional AI workspace combining conversational intelligence, document understanding, and real-time tool capabilities.** | Stack | Details | |-------|---------| | **Agent Framework** | LangGraph `create_agent` with structured tool-use | | **LLM** | Groq `openai/gpt-oss-120b` (ultra-fast inference) | | **RAG Pipeline** | FAISS + HuggingFace/Google embeddings + MMR retrieval | | **Tools** | Calculator (AST-safe), Date, Web Search (DDGS), Weather (Open-Meteo) | | **UI** | Streamlit with personas, streaming, export (TXT/JSON/MD) | **Highlights:** 5 personas, multi-format document RAG, real-time streaming, production patterns --- ### 📚 [Basic RAG System](https://github.com/PrathamBaraskar/basic_rag_system) > **High-performance Retrieval-Augmented Generation system transforming static documents into interactive knowledge bases.** | Stack | Details | |-------|---------| | **Vector Store** | ChromaDB with persistent storage | | **Embeddings** | MistralAI (high-quality semantic embeddings) | | **LLM** | OpenRouter (access to multiple SOTA models) | | **Retrieval** | MMR (Maximal Marginal Relevance) for diverse results | | **Frontend** | Modern web interface + FastAPI backend | **Highlights:** Source-cited answers, PDF ingestion pipeline, live demo deployed --- ### 🔐 [Multimodal Face Anti-Spoofing Fusion](https://github.com/PrathamBaraskar/face-anti-spoofing-fusion) > **Production-grade multi-modal face anti-spoofing with two-stage cascade architecture for secure e-KYC identity verification.** | Stack | Details | |-------|---------| | **Stage 1** | 5 Unimodal Detectors: RGB (EfficientNet-B4), Depth (ResNet-50), IR (MobileNetV3), rPPG (1D CNN), Deepfake (Xception+DCT) | | **Stage 2** | Cross-Modal Attention Fusion (8-head MHA, 256-dim) | | **Cascade** | Early rejection (40-60% compute savings) + timeout guard | | **Identity** | DeepFace Facenet embeddings + cosine matching | | **Demo** | 4-page Streamlit e-KYC portal + OpenCV real-time | **Highlights:** EER <5%, APCER/BPCER metrics, IEEE published, real-time inference --- ## 🛠 **Tech Stack & Tools** ### **Generative AI & LLMs** <p align=\"left\"> <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg\" alt=\"Python\" width=\"45\" height=\"45\"/> <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg\" alt=\"PyTorch\" width=\"45\" height=\"45\"/> <img src=\"https://raw.githubusercontent.com/langchain-ai/langchain/master/docs/static/img/langchain_icon.png\" alt=\"LangChain\" width=\"45\" height=\"45\"/> <img src=\"https://github.com/langchain-ai/langgraph/raw/main/docs/static/img/langgraph_icon.png\" alt=\"LangGraph\" width=\"45\" height=\"45\"/> <img src=\"https://huggingface.co/front/assets/huggingface_logo-noborder.svg\" alt=\"Hugging Face\" width=\"45\" height=\"45\"/> <img src=\"https://groq.com/wp-content/uploads/2024/03/Groq_Logo_Secondary_DarkBG.png\" alt=\"Groq\" width=\"45\" height=\"45\"/> </p> ### **Vector Search & Databases** <p align=\"left\"> <img src=\"https://raw.githubusercontent.com/chroma-core/chroma/main/assets/logo-dark.svg\" alt=\"ChromaDB\" width=\"45\" height=\"45\"/> <img src=\"https://github.com/facebookresearch/faiss/raw/main/logo/Faiss_logo.png\" alt=\"FAISS\" width=\"45\" height=\"45\"/> <img src=\"https://mistral.ai/favicon.ico\" alt=\"Mistral AI\" width=\"45\" height=\"45\"/> </p> ### **Backend & Deployment** <p align=\"left\"> <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg\" alt=\"FastAPI\" width=\"45\" height=\"45\"/> <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg\" alt=\"Streamlit\" width=\"45\" height=\"45\"/> <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg\" alt=\"Docker\" width=\"45\" height=\"45\"/> <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg\" alt=\"Git\" width=\"45\" height=\"45\"/> </p> ### **Computer Vision & Data** <p align=\"left\"> <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg\" alt=\"OpenCV\" width=\"45\" height=\"45\"/> <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg\" alt=\"NumPy\" width=\"45\" height=\"45\"/> <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg\" alt=\"Pandas\" width=\"45\" height=\"45\"/> <img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg\" alt=\"Scikit-Learn\" width=\"45\" height=\"45\"/> </p> --- ## 📊 **GitHub Analytics** <p align=\"center\"> <img src=\"https://github-readme-stats.vercel.app/api?username=PrathamBaraskar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true\" alt=\"GitHub Stats\" height=\"165\"/> <img src=\"https://github-readme-stats.vercel.app/api/top-langs/?username=PrathamBaraskar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8\" alt=\"Top Languages\" height=\"165\"/> </p> <p align=\"center\"> <img src=\"https://github-readme-streak-stats.herokuapp.com/?user=PrathamBaraskar&theme=tokyonight&hide_border=true\" alt=\"GitHub Streak\" height=\"165\"/> <img src=\"https://github-readme-stats.vercel.app/api/wakatime?username=PrathamBaraskar&theme=tokyonight&hide_border=true\" alt=\"WakaTime\" height=\"165\"/> </p> --- ## 🐍 **Contribution Snake Game** <p align=\"center\"> <img src=\"https://github.com/PrathamBaraskar/PrathamBaraskar/blob/output/github-contribution-grid-snake.svg\" alt=\"Snake Animation\"/> </p> --- ## 📈 **Profile Views & Activity** <p align=\"center\"> <img src=\"https://komarev.com/ghpvc/?username=PrathamBaraskar&color=00D4FF&style=for-the-badge&label=Profile+Views\" alt=\"Profile Views\"/> </p> <p align=\"center\"> <img src=\"https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PrathamBaraskar&theme=tokyonight\" alt=\"Profile Details\"/> </p> --- ## 📬 **Let's Connect** <p align=\"center\"> <strong>Open to:</strong> AI Engineering roles | Research collaborations | Open source contributions </p> <p align=\"center\"> <a href=\"https://www.linkedin.com/in/prathambaraskar\"> <img src=\"https://img.shields.io/badge/Let's%20connect%20on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white\" alt=\"Connect on LinkedIn\"/> </a> <a href=\"mailto:prathambaraskar1234@gmail.com\"> <img src=\"https://img.shields.io/badge/Send%20me%20an-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white\" alt=\"Send Email\"/> </a> </p> --- <p align=\"center\"> <img src=\"https://capsule-render.vercel.app/api?animation=fadeIn&type=waving&color=gradient&height=80&section=footer\"/> </p> <p align=\"center\"> <sub>Built with ❤️ using <a href=\"https://github.com/PrathamBaraskar\">GitHub</a> • Inspired by <a href=\"https://medium.com/design-bootcamp/how-to-design-an-attractive-github-profile-readme-3618d6c53783\">Piyush Malhotra's design guide</a></sub> </p>"
+                  - button "Copy code to clipboard" [ref=f18e328] [cursor=pointer]

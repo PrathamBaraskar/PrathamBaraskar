@@ -1,0 +1,566 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - link "Homepage" [ref=e6] [cursor=pointer]:
+        - /url: /?source=---top_nav_layout_nav--------------------------------------------
+      - combobox "search" [ref=e14]
+    - button "Get the Medium app" [ref=e16] [cursor=pointer]:
+      - generic [ref=e20]: Get app
+    - link "Write" [ref=e23] [cursor=pointer]:
+      - /url: /m/signin?operation=register&redirect=https%3A%2F%2Fmedium.com%2Fnew-story&source=---top_nav_layout_nav-----------------------new_post_topnav---------------------
+    - generic [ref=e29]:
+      - paragraph [ref=e30]:
+        - button "Sign up" [ref=e32]
+      - paragraph [ref=e34]:
+        - link "Sign in" [ref=e36] [cursor=pointer]:
+          - /url: /m/signin?operation=login&redirect=https%3A%2F%2Fmedium.com%2Fdesign-bootcamp%2Fhow-to-design-an-attractive-github-profile-readme-3618d6c53783&source=post_page---top_nav_layout_nav-----------------------global_nav---------------------
+    - button "user options menu" [ref=e41] [cursor=pointer]:
+      - img "Unknown user" [ref=e43]
+  - generic [ref=e47]:
+    - link [ref=e54] [cursor=pointer]:
+      - /url: /design-bootcamp?source=post_page---publication_nav-48e972f5c24e-3618d6c53783------------------------------------------
+      - heading "Bootcamp" [level=2] [ref=e55]
+    - navigation "Table of contents":
+      - button "Table of contents" [ref=e57]
+    - article [ref=e64]:
+      - generic [ref=e68]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - link "Github" [ref=e77] [cursor=pointer]:
+              - /url: /tag/github?source=post_page---header_tags--3618d6c53783------------------------------------------
+            - button "Follow Github" [ref=e79] [cursor=pointer]
+          - generic [ref=e82]:
+            - link "Design" [ref=e86] [cursor=pointer]:
+              - /url: /tag/design?source=post_page---header_tags--3618d6c53783------------------------------------------
+            - button "Follow Design" [ref=e88] [cursor=pointer]
+          - generic [ref=e91]:
+            - link "Readme" [ref=e95] [cursor=pointer]:
+              - /url: /tag/readme?source=post_page---header_tags--3618d6c53783------------------------------------------
+            - button "Follow Readme" [ref=e97] [cursor=pointer]
+          - generic [ref=e100]:
+            - link "Profile" [ref=e104] [cursor=pointer]:
+              - /url: /tag/profile?source=post_page---header_tags--3618d6c53783------------------------------------------
+            - button "Follow Profile" [ref=e106] [cursor=pointer]
+          - generic [ref=e109]:
+            - link "Github Actions" [ref=e113] [cursor=pointer]:
+              - /url: /tag/github-actions?source=post_page---header_tags--3618d6c53783------------------------------------------
+            - button "Follow Github Actions" [ref=e115] [cursor=pointer]
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - heading "How to Design an Attractive GitHub Profile Readme…" [level=1] [ref=e122]
+            - generic [ref=e125]:
+              - generic [ref=e126]:
+                - generic [ref=e127]:
+                  - link [ref=e131] [cursor=pointer]:
+                    - /url: /@thepiyushmalhotra?source=post_page---byline--3618d6c53783------------------------------------------
+                    - img "Piyush Malhotra" [ref=e134]
+                  - link "Piyush Malhotra" [ref=e143] [cursor=pointer]:
+                    - /url: /@thepiyushmalhotra?source=post_page---byline--3618d6c53783------------------------------------------
+                - generic [ref=e146]:
+                  - generic [ref=e147]: 9 min read
+                  - generic [aria-hidden] [ref=e149]: ·
+                  - generic [ref=e150]: May 12, 2022
+              - generic [ref=e151]:
+                - generic [ref=e153]:
+                  - generic [ref=e155]:
+                    - link [ref=e158] [cursor=pointer]:
+                      - /url: /m/signin?actionUrl=https%3A%2F%2Fmedium.com%2F_%2Fvote%2Fdesign-bootcamp%2F3618d6c53783&operation=register&redirect=https%3A%2F%2Fmedium.com%2Fdesign-bootcamp%2Fhow-to-design-an-attractive-github-profile-readme-3618d6c53783&user=Piyush+Malhotra&userId=9938e86d872&source=---header_actions--3618d6c53783---------------------clap_footer---------------------
+                      - generic [ref=e161]:
+                        - img "clap"
+                    - paragraph [ref=e163]: "--"
+                  - button "responses" [ref=e168] [cursor=pointer]:
+                    - paragraph [ref=e171]: "7"
+                  - link "Repost" [ref=e177] [cursor=pointer]:
+                    - /url: /m/signin?actionUrl=https%3A%2F%2Fmedium.com%2F_%2Frepost%2Fp%2F3618d6c53783&operation=register&redirect=https%3A%2F%2Fmedium.com%2Fdesign-bootcamp%2Fhow-to-design-an-attractive-github-profile-readme-3618d6c53783&user=Piyush+Malhotra&userId=9938e86d872&source=---header_actions--3618d6c53783---------------------repost_header---------------------
+                - generic [ref=e183]:
+                  - link [ref=e189] [cursor=pointer]:
+                    - /url: /m/signin?actionUrl=https%3A%2F%2Fmedium.com%2F_%2Fbookmark%2Fp%2F3618d6c53783&operation=register&redirect=https%3A%2F%2Fmedium.com%2Fdesign-bootcamp%2Fhow-to-design-an-attractive-github-profile-readme-3618d6c53783&source=---header_actions--3618d6c53783---------------------bookmark_footer---------------------
+                    - img "Add to list bookmark button" [ref=e191]
+                  - button "Listen" [disabled] [ref=e202]
+                  - button "Share Post" [ref=e209] [cursor=pointer]
+          - blockquote [ref=e212]:
+            - paragraph [ref=e213]: Aesthetically Pleasing…
+          - figure "Octocat — Virginia Estrella (Pinterest)" [ref=e214]
+          - paragraph [ref=e218]:
+            - text: "After shuffling through a lot of ideas about what should be my next blog post, I decided to go with a fairly simple one this time:"
+            - strong [ref=e219]: How to create a visually appealing GitHub Profile Readme.
+            - text: You all knew this was coming right? Some of you might be thinking “Ugh, great, yet another blog on how to make an impressive GitHub profile 😑”. Well…yes. But just because something already exists doesn’t mean that you cannot create your unique version of it. Most people do make their profile readme’s interesting but what’s the difference between profiles that look good and the ones that are aesthetically pleasing?
+          - paragraph [ref=e220]:
+            - text: So here we are, I am going to show you guys how to design a stellar GitHub Profile Readme and I’m going to use
+            - link [ref=e221] [cursor=pointer]:
+              - /url: https://github.com/thepiyushmalhotra
+              - strong [ref=e222]: my profile
+            - text: as an example. I’ll mention all the resources that I used for my profile and how you can customize it according to your style.
+          - paragraph [ref=e223]:
+            - text: But before we get into the design and styling of the profile, many of you may ask “
+            - strong [ref=e224]: What’s the reason for doing this?
+            - text: ” and “
+            - strong [ref=e225]: Is it necessary?
+            - text: ”. To that, I would say it’s not necessary to style your profile and make it unique. There is no major downside to not creating a readme profile but there are definitely a lot of upsides to it.
+          - paragraph [ref=e226]:
+            - text: Everyone used GitHub as a dumping ground for their projects, just using it simply for what it was designed which is source control, and collaborating with others on a project or contributing towards open source. But in 2020, when GitHub released this new feature of creating our very own unique readme profile, it provided a way for developers and artists alike to showcase their work professionally in the form of a “
+            - strong [ref=e227]: personal resume
+            - text: ” on GitHub. That’s all it is,
+            - strong [ref=e228]: a special repo that acts as a visually impressive portfolio for other developers and employers to check out.
+            - text: So read on for some incredible tips on styling your GitHub Profile!
+        - separator [ref=e229]
+        - generic [ref=e235]:
+          - heading "1. The Very First Steps 🐤" [level=3] [ref=e236]
+          - paragraph [ref=e237]:
+            - text: To start designing your GitHub profile, we first have to create a new public repository. Click the “
+            - strong [ref=e238]: +
+            - text: ” icon at the top right and choose “
+            - strong [ref=e239]:
+              - emphasis [ref=e240]: New Repository
+            - text: ”. After that comes the critical step,
+            - strong [ref=e241]:
+              - emphasis [ref=e242]: make sure that the name of the repo is the same as your username
+            - text: ". Refer to the example below:"
+          - figure "thepiyushmalhotra" [ref=e243]:
+            - button "Press enter or click to view image in full size" [ref=e244]
+            - link "thepiyushmalhotra" [ref=e249] [cursor=pointer]:
+              - /url: https://github.com/thepiyushmalhotra
+          - paragraph [ref=e250]:
+            - text: GitHub will let you know that you have found a special repo whose README.md file can be customized. We want to keep this repo “
+            - strong [ref=e251]:
+              - emphasis [ref=e252]: public
+            - emphasis [ref=e253]: ”
+            - text: so that it can be
+            - emphasis [ref=e254]
+            - text: displayed on your GitHub profile. You can provide a brief description of the repository (e.g.
+            - emphasis [ref=e255]: “
+            - strong [ref=e256]:
+              - emphasis [ref=e257]: My GitHub Profile
+            - emphasis [ref=e258]: ”)
+            - text: though this step is optional. After that, tick the checkbox
+            - emphasis [ref=e259]: “
+            - strong [ref=e260]:
+              - emphasis [ref=e261]: Add a README file
+            - emphasis [ref=e262]: ”
+            - text: and click on
+            - emphasis [ref=e263]: “
+            - strong [ref=e264]:
+              - emphasis [ref=e265]: Create repository
+            - emphasis [ref=e266]: ”.
+            - text: Going ahead, we will alter this README file and personalize it.
+          - figure "GitHub Profile Settings" [ref=e267]:
+            - button "Press enter or click to view image in full size" [ref=e268]
+        - separator [ref=e273]
+        - generic [ref=e279]:
+          - heading "2. A Unique Header ❄️" [level=3] [ref=e280]
+          - paragraph [ref=e281]: "Your profile’s header is the first thing that people will observe so it must stand out from the other profiles. We want that initial “hook” that attracts the viewer. And for that to happen, my suggestion would be to avoid following the common design norms. For example, many developers use this layout for their “About” section:"
+          - generic [ref=e282]: "### Hi there 👋* 👂 My name is ...* 👩 Pronouns: ...* 🔭 I’m currently working on ...* 🌱 I’m currently learning ...* 🤝 I’m looking to collaborate on ...* 🤔 I’m looking for help with ...* 💬 Ask me about ...* 📫 How to reach me: ...* ❤️ I love ...* ⚡ Fun fact: ..."
+          - paragraph [ref=e284]:
+            - text: It’s completely fine to use this template though as long as you change other aspects of your profile. I went in another direction for creating the header and then added the “
+            - strong [ref=e285]:
+              - emphasis [ref=e286]: About Me
+            - text: ” section after that. I’ll guide you along the way with the resources I used for that.
+          - figure "My GitHub’s Profile Header" [ref=e287]:
+            - button "Press enter or click to view image in full size" [ref=e288]
+            - link "My GitHub’s Profile Header" [ref=e293] [cursor=pointer]:
+              - /url: https://github.com/thepiyushmalhotra
+          - list [ref=e294]:
+            - listitem [ref=e295]:
+              - text: The very first thing that you can see is that animated header with the text “Hey Everyone!” I used the
+              - link [ref=e296] [cursor=pointer]:
+                - /url: https://github.com/kyechan99/capsule-render
+                - strong [ref=e297]: capsule-render GitHub repo
+              - text: for this one. I came across this great resource while I was searching for ways to decorate your GitHub repo. You can add background images and text on top of them and also, who doesn’t love animations! It’s super simple to use and has been well documented on the Repo. Here is my configuration of the render.
+          - generic [ref=e299]:
+            - text: <p align="center"> <img src="
+            - link "https://capsule-render.vercel.app/api?text=Hey" [ref=e300] [cursor=pointer]:
+              - /url: https://capsule-render.vercel.app/api?text=Hey
+            - text: Everyone!🕹️&animation=fadeIn&type=waving&color=gradient&height=100"/></p>
+          - list [ref=e301]:
+            - listitem [ref=e302]:
+              - text: After inserting a simple heading, to provide links to my various accounts like LinkedIn, Medium, Dev.to, and also my portfolio website, I wanted a minimalistic and textless way to do it. So, I decided to use icons. There are many online tools available that provide thousands of free icons to use. I used
+              - link [ref=e303] [cursor=pointer]:
+                - /url: https://www.iconfinder.com/
+                - strong [ref=e304]: IconFinder
+              - strong [ref=e305]
+              - text: and personally loved it. There are many other popular options available that you can use like
+              - link [ref=e306] [cursor=pointer]:
+                - /url: https://shields.io/
+                - strong [ref=e307]: Shields.io
+              - text: ","
+              - link [ref=e308] [cursor=pointer]:
+                - /url: https://github.com/Ileriayo/markdown-badges
+                - strong [ref=e309]: markdown-badges
+              - text: ","
+              - link [ref=e310] [cursor=pointer]:
+                - /url: https://www.vectorlogo.zone/index.html
+                - strong [ref=e311]: vector-logo-zone
+              - text: ","
+              - link [ref=e312] [cursor=pointer]:
+                - /url: https://simpleicons.org/
+                - strong [ref=e313]: simple-icons
+              - text: ", etc."
+          - paragraph [ref=e314]:
+            - text: The png source of the icon just needs to be imported into the
+            - emphasis [ref=e315]: <
+            - strong [ref=e316]:
+              - emphasis [ref=e317]: img
+            - emphasis [ref=e318]: ">"
+            - text: "tag as shown below:"
+          - generic [ref=e320]:
+            - text: <a href="
+            - link "https://www.instagram.com/thepiyushmalhotra/" [ref=e321] [cursor=pointer]:
+              - /url: https://www.instagram.com/thepiyushmalhotra/
+            - text: "\"> <img height=\"50\" src=\""
+            - link "https://user-images.githubusercontent.com/46517096/166974368-9798f39f-1f46-499c-b14e-81f0a3f83a06.png" [ref=e322] [cursor=pointer]:
+              - /url: https://user-images.githubusercontent.com/46517096/166974368-9798f39f-1f46-499c-b14e-81f0a3f83a06.png
+            - text: "\"/></a>"
+          - list [ref=e323]:
+            - listitem [ref=e324]:
+              - text: Now comes the fun part, adding that glorious GIF! GIFS make our profile more
+              - strong [ref=e325]: dynamic and eye-catching
+              - text: . Honestly, you can put up any GIF you want. It can be a popular meme, a programming gif, an iconic scene from a movie or a tv show, or something that tells people a little bit about your hobbies. In my case, it’s anime so that’s what I went with. Popular gif sharing websites like
+              - link [ref=e326] [cursor=pointer]:
+                - /url: https://giphy.com/
+                - strong [ref=e327]: Giphy
+              - strong [ref=e328]
+              - text: and
+              - link [ref=e329] [cursor=pointer]:
+                - /url: https://tenor.com/
+                - strong [ref=e330]: Tenor
+              - text: can be used to pull any gif you like and it works the same way as adding the icons, just copy the image address and paste it inside the “
+              - strong [ref=e331]:
+                - emphasis [ref=e332]: src
+              - text: ” attribute of the
+              - emphasis [ref=e333]: <
+              - strong [ref=e334]:
+                - emphasis [ref=e335]: img
+              - emphasis [ref=e336]: ">"
+              - text: tag.
+        - separator [ref=e337]
+        - generic [ref=e343]:
+          - heading "3. The “About Me” Section 👨‍💻" [level=3] [ref=e344]
+          - paragraph [ref=e345]:
+            - text: This is the section that I was talking about earlier where most developers use the template shown above. If you want to make your profile stand out, then I would suggest changing the design aspects of this section as well. I went ahead and used
+            - strong [ref=e346]: YAML
+            - text: format while editing the readme so that the information reads like
+            - strong [ref=e347]:
+              - emphasis [ref=e348]: code
+            - text: when you preview the profile.
+          - figure "My GitHub’s About Section" [ref=e349]:
+            - button "Press enter or click to view image in full size" [ref=e350]
+            - link "My GitHub’s About Section" [ref=e355] [cursor=pointer]:
+              - /url: https://github.com/thepiyushmalhotra
+          - paragraph [ref=e356]: "It adds a touch of professionalism and also as a bonus, looks neat! To display this format, just wrap your text as shown below and you’ll be good to go:"
+          - generic [ref=e357]: "```yaml* YOUR TEXT GOES HERE *```"
+        - separator [ref=e359]
+        - generic [ref=e365]:
+          - heading "4. Tools and Tech Stuff 🧰" [level=3] [ref=e366]
+          - paragraph [ref=e367]:
+            - text: In this section, you can showcase your skills and list the tools and technologies that you’re familiar with. I always prefer
+            - strong [ref=e368]: minimal and crisp
+            - text: design choices over cluttered data so I went ahead with icons this time as well. Us humans prefer information through visual mediums much more than anything else, right?
+          - paragraph [ref=e369]:
+            - text: You can use all of the stuff that I mentioned above in step 2 like
+            - link [ref=e370] [cursor=pointer]:
+              - /url: https://www.iconfinder.com/
+              - strong [ref=e371]: IconFinder
+            - text: ","
+            - link [ref=e372] [cursor=pointer]:
+              - /url: https://shields.io/
+              - strong [ref=e373]: Shields.io
+            - text: ","
+            - link [ref=e374] [cursor=pointer]:
+              - /url: https://github.com/Ileriayo/markdown-badges
+              - strong [ref=e375]: markdown-badges
+            - text: ","
+            - link [ref=e376] [cursor=pointer]:
+              - /url: https://www.vectorlogo.zone/index.html
+              - strong [ref=e377]: vector-logo-zone
+            - text: ","
+            - link [ref=e378] [cursor=pointer]:
+              - /url: https://simpleicons.org/
+              - strong [ref=e379]: simple-icons
+            - text: ", etc. But for this section, I would personally recommend"
+            - link [ref=e380] [cursor=pointer]:
+              - /url: https://devicon.dev/
+              - strong [ref=e381]: DevIcon
+            - text: . Unlike other resources, DevIcon is built for providing the icons solely related to programming languages and development tools which makes it a perfect fit.
+          - figure "My GitHub Skills Section" [ref=e382]:
+            - button "Press enter or click to view image in full size" [ref=e383]
+            - link "My GitHub Skills Section" [ref=e388] [cursor=pointer]:
+              - /url: https://github.com/thepiyushmalhotra
+          - paragraph [ref=e389]:
+            - text: Just copy the SVG image source from DevIcon’s website and paste it inside a <
+            - strong [ref=e390]: p
+            - text: "> tag to show multiple icons!"
+          - generic [ref=e392]:
+            - text: <h2> 🚀 &nbsp;Some Tools I Have Used and Learned</h2><p align="left"><img src="
+            - link "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" [ref=e393] [cursor=pointer]:
+              - /url: https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg
+            - text: "\" alt=\"vscode\" width=\"45\" height=\"45\"/><img src=\""
+            - link "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" [ref=e394] [cursor=pointer]:
+              - /url: https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg
+            - text: "\" alt=\"bash\" width=\"45\" height=\"45\"/><img src=\""
+            - link "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" [ref=e395] [cursor=pointer]:
+              - /url: https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg
+            - text: "\" alt=\"php\" width=\"45\" height=\"45\"/></p>"
+        - separator [ref=e396]
+        - generic [ref=e402]:
+          - heading "5. Your GitHub History 📈" [level=3] [ref=e403]
+          - paragraph [ref=e404]:
+            - text: Finally, at the end of your Profile README, you can practically include anything. Some developers put up what’s currently playing on their
+            - link [ref=e405] [cursor=pointer]:
+              - /url: https://github.com/kittinan/spotify-github-profile
+              - strong [ref=e406]: Spotify profile
+            - text: ", some add their"
+            - link [ref=e407] [cursor=pointer]:
+              - /url: https://github.com/anuraghazra/github-readme-stats
+              - strong [ref=e408]: GitHub stats
+            - text: or some add a fun little snake game on your GitHub contribution graph like me which I’ll show you guys how to put up!
+          - figure "My GitHub Stats!" [ref=e409]:
+            - button "Press enter or click to view image in full size" [ref=e410]
+            - link [ref=e415] [cursor=pointer]:
+              - /url: https://github.com/thepiyushmalhotra
+              - strong [ref=e416]: My GitHub Stats!
+          - paragraph [ref=e417]:
+            - text: I begin with two GitHub ReadMe Stat Cards. One shows my total number of stars, commits and pull requests, etc. And the other one displays my most used Programming languages in percentages. You guys can get these cards from the popular
+            - link [ref=e418] [cursor=pointer]:
+              - /url: https://github.com/anuraghazra/github-readme-stats
+              - strong [ref=e419]: GitHub ReadMe Stats Repo
+            - text: and the best part about these is that they are fully customizable with different settings and themes!
+          - paragraph [ref=e420]:
+            - text: Next up is probably my favorite thing out of all of my profile elements. Making a
+            - strong [ref=e421]: Snake Game out of your GitHub Contribution Graph
+            - text: . It’s fairly easy to set up and looks extremely satisfying when the snake gobbles up your commit graph.
+          - paragraph [ref=e422]: To set it up for your profile, we are going to use something called GitHub Actions. GitHub Actions are CI/CD tools in GitHub where you can initiate workflows that automatically run, deploy and build your stuff.
+          - generic [ref=e424]:
+            - text: "![Snake animation]("
+            - link "https://github.com/thepiyushmalhotra/thepiyushmalhotra/blob/output/github-contribution-grid-snake.svg" [ref=e425] [cursor=pointer]:
+              - /url: https://github.com/thepiyushmalhotra/thepiyushmalhotra/blob/output/github-contribution-grid-snake.svg
+            - text: )
+          - list [ref=e426]:
+            - listitem [ref=e427]: The first step is to copy this line above and add it to your profile’s README. Make sure to change the username to yours instead of mine.
+            - listitem [ref=e428]: Now we need to create a GitHub workflow so that the contribution graph in the snake animation will get updated according to the cronjob that we will set up.
+            - listitem [ref=e429]:
+              - text: Go to your “
+              - strong [ref=e430]:
+                - emphasis [ref=e431]: Actions
+              - text: ” tab in your README repository and create a New Workflow. This will generate a new folder in your repository called “
+              - strong [ref=e432]:
+                - emphasis [ref=e433]: .github/workflows
+              - text: ” and after that, it will make a new file inside of it called “
+              - strong [ref=e434]:
+                - emphasis [ref=e435]: main.yml
+              - text: ”.
+          - figure "Setup a New Workflow" [ref=e436]:
+            - button "Press enter or click to view image in full size" [ref=e437]
+          - figure "main.yml file" [ref=e442]:
+            - button "Press enter or click to view image in full size" [ref=e443]
+          - list [ref=e448]:
+            - listitem [ref=e449]: "Delete everything inside of the newly created main.yml file and add this code to it below:"
+          - generic [ref=e450]:
+            - generic [ref=e451]: "name: Generate Datason: schedule: # execute every 12 hours - cron: \"* */12 * * *\" workflow_dispatch:jobs: build: name: Jobs to update datas runs-on: ubuntu-latest steps: # Snake Animation - uses: Platane/snk@master id: snake-gif"
+            - generic [ref=e452]: "with: github_user_name: thepiyushmalhotra svg_out_path: dist/github-contribution-grid-snake.svg - uses: crazy-max/ghaction-github-pages@v2.1.3 with: target_branch: output build_dir: dist env: GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}"
+          - list [ref=e453]:
+            - listitem [ref=e454]:
+              - text: Make sure to replace my username with yours. We use a
+              - strong [ref=e455]:
+                - emphasis [ref=e456]: cronjob
+              - text: here that updates every 12 hours so whenever you have a new commit, it's going to get added to your snake animation.
+            - listitem [ref=e457]:
+              - text: The final step is to go back to your “
+              - strong [ref=e458]:
+                - emphasis [ref=e459]: Actions
+              - text: ” page of your README file, click the newly created workflow “
+              - strong [ref=e460]:
+                - emphasis [ref=e461]: Generate Datas
+              - text: ” or any name that you give it, and click the “
+              - strong [ref=e462]:
+                - emphasis [ref=e463]: Run Workflow
+              - text: ” button.
+          - figure "Run Your Workflow" [ref=e464]:
+            - button "Press enter or click to view image in full size" [ref=e465]
+          - paragraph [ref=e470]: Et voila! Your Snake GitHub Contribution Graph is active now. Enjoy watching that snake eat up your hard work! To wrap it all up, I just added another capsule render animation at the footer which looked nice to me as you can see in the GIF above.
+        - separator [ref=e471]
+        - generic [ref=e477]:
+          - paragraph [ref=e478]: "I’ve also mentioned some extra collated list of resources for your individual design needs:"
+          - list [ref=e479]:
+            - listitem [ref=e480]:
+              - link [ref=e481] [cursor=pointer]:
+                - /url: https://github.com/abhisheknaiidu/awesome-github-profile-readme
+                - strong [ref=e482]:
+                  - emphasis [ref=e483]: Awesome-GitHub-Profile-Readme
+              - text: — A list of amazing Readmes from many talented developers!
+            - listitem [ref=e484]:
+              - link [ref=e485] [cursor=pointer]:
+                - /url: https://rahuldkjain.github.io/gh-profile-readme-generator/
+                - strong [ref=e486]:
+                  - emphasis [ref=e487]: GitHub Readme Generator
+              - text: — An easy way to quickly generate a basic design template for your profile.
+            - listitem [ref=e488]:
+              - text: Read up more on
+              - link [ref=e489] [cursor=pointer]:
+                - /url: https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions
+                - strong [ref=e490]:
+                  - emphasis [ref=e491]: GitHub Actions
+              - text: if you’re interested in automation.
+            - listitem [ref=e492]:
+              - text: Generate various
+              - link [ref=e493] [cursor=pointer]:
+                - /url: https://github.com/lowlighter/metrics
+                - strong [ref=e494]:
+                  - emphasis [ref=e495]: GitHub metrics
+              - text: that can be embedded anywhere.
+            - listitem [ref=e496]:
+              - text: If you want a quick and simple way to create cronjobs and learn more about them, then
+              - link [ref=e497] [cursor=pointer]:
+                - /url: https://crontab.guru/
+                - strong [ref=e498]:
+                  - emphasis [ref=e499]: Crontab Guru
+              - text: is a pretty good resource and you get to know the exact time that your workflow will run.
+          - paragraph [ref=e500]:
+            - text: And that was it for my GitHub Profile Design. Hope you guys liked this blog post on
+            - strong [ref=e501]: how to design an attractive GitHub Profile Readme that’s aesthetically pleasing as well as functional
+            - text: . Let me know if I can make some additions or changes to this article or if I missed some other fun stuff on GitHub. I do plan to add a blog post workflow as well which can show your latest blog posts from Dev.to but I’ll leave that for another short article.
+          - paragraph [ref=e502]: "Thank you for reading! If you liked my writing, here are some of my other informative articles:"
+          - list [ref=e503]:
+            - listitem [ref=e504]:
+              - link [ref=e505] [cursor=pointer]:
+                - /url: /@thepiyushmalhotra/most-important-things-to-learn-other-than-coding-34ef11208c48
+                - strong [ref=e506]: Most Important Things to Learn Other than Coding…
+            - listitem [ref=e507]:
+              - link [ref=e508] [cursor=pointer]:
+                - /url: https://thepiyushmalhotra.medium.com/hard-to-swallow-pills-every-new-developer-should-take-79e97caec128
+                - strong [ref=e509]: Hard to swallow pills every new Developer should take
+              - strong [ref=e510]: .
+            - listitem [ref=e511]:
+              - link [ref=e512] [cursor=pointer]:
+                - /url: https://thepiyushmalhotra.medium.com/revisiting-atomic-habits-my-first-book-of-2021-and-2022-dbfab833809f
+                - strong [ref=e513]: Revisiting Atomic Habits — My First Book of 2021 and 2022
+            - listitem [ref=e514]:
+              - link [ref=e515] [cursor=pointer]:
+                - /url: https://thepiyushmalhotra.medium.com/the-analysis-paralysis-of-learning-to-code-9b07dac44366
+                - strong [ref=e516]: The Analysis Paralysis of Learning to Code…
+            - listitem [ref=e517]:
+              - link [ref=e518] [cursor=pointer]:
+                - /url: https://thepiyushmalhotra.medium.com/the-beginner-friendly-way-to-learn-from-freecodecamp-on-youtube-32ac1730edd2
+                - strong [ref=e519]: The Beginner-friendly way to learn from FreeCodeCamp on YouTube.
+          - paragraph [ref=e520]:
+            - text: Let’s have a Chat! Connect with me on
+            - link [ref=e521] [cursor=pointer]:
+              - /url: https://github.com/thepiyushmalhotra
+              - strong [ref=e522]: GitHub
+            - text: ","
+            - link [ref=e523] [cursor=pointer]:
+              - /url: https://twitter.com/Ipiyushmalhotra
+              - strong [ref=e524]: Twitter
+            - text: ", and"
+            - link [ref=e525] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/thepiyushmalhotra/
+              - strong [ref=e526]: LinkedIn
+            - text: . Ciao!
+    - generic [ref=e529]:
+      - generic [ref=e531]:
+        - link "Github" [ref=e535] [cursor=pointer]:
+          - /url: /tag/github?source=post_page---footer_tags--3618d6c53783------------------------------------------
+        - button "Follow Github" [ref=e537] [cursor=pointer]
+      - generic [ref=e541]:
+        - link "Design" [ref=e545] [cursor=pointer]:
+          - /url: /tag/design?source=post_page---footer_tags--3618d6c53783------------------------------------------
+        - button "Follow Design" [ref=e547] [cursor=pointer]
+      - generic [ref=e551]:
+        - link "Readme" [ref=e555] [cursor=pointer]:
+          - /url: /tag/readme?source=post_page---footer_tags--3618d6c53783------------------------------------------
+        - button "Follow Readme" [ref=e557] [cursor=pointer]
+      - generic [ref=e561]:
+        - link "Profile" [ref=e565] [cursor=pointer]:
+          - /url: /tag/profile?source=post_page---footer_tags--3618d6c53783------------------------------------------
+        - button "Follow Profile" [ref=e567] [cursor=pointer]
+      - generic [ref=e571]:
+        - link "Github Actions" [ref=e575] [cursor=pointer]:
+          - /url: /tag/github-actions?source=post_page---footer_tags--3618d6c53783------------------------------------------
+        - button "Follow Github Actions" [ref=e577] [cursor=pointer]
+    - contentinfo [ref=e580]:
+      - generic [ref=e584]:
+        - generic [ref=e585]:
+          - generic [ref=e588]:
+            - link [ref=e591] [cursor=pointer]:
+              - /url: /m/signin?actionUrl=https%3A%2F%2Fmedium.com%2F_%2Fvote%2Fdesign-bootcamp%2F3618d6c53783&operation=register&redirect=https%3A%2F%2Fmedium.com%2Fdesign-bootcamp%2Fhow-to-design-an-attractive-github-profile-readme-3618d6c53783&user=Piyush+Malhotra&userId=9938e86d872&source=---footer_actions--3618d6c53783---------------------clap_footer---------------------
+              - generic [ref=e594]:
+                - img "clap"
+            - paragraph [ref=e596]: "--"
+          - button "responses" [ref=e601] [cursor=pointer]:
+            - paragraph [ref=e604]: "7"
+          - link "Repost" [ref=e610] [cursor=pointer]:
+            - /url: /m/signin?actionUrl=https%3A%2F%2Fmedium.com%2F_%2Frepost%2Fp%2F3618d6c53783&operation=register&redirect=https%3A%2F%2Fmedium.com%2Fdesign-bootcamp%2Fhow-to-design-an-attractive-github-profile-readme-3618d6c53783&user=Piyush+Malhotra&userId=9938e86d872&source=---footer_actions--3618d6c53783---------------------repost_footer---------------------
+        - generic [ref=e616]:
+          - link [ref=e623] [cursor=pointer]:
+            - /url: /m/signin?actionUrl=https%3A%2F%2Fmedium.com%2F_%2Fbookmark%2Fp%2F3618d6c53783&operation=register&redirect=https%3A%2F%2Fmedium.com%2Fdesign-bootcamp%2Fhow-to-design-an-attractive-github-profile-readme-3618d6c53783&source=---footer_actions--3618d6c53783---------------------bookmark_footer---------------------
+            - img "Add to list bookmark button" [ref=e625]
+          - button "Share Post" [ref=e633] [cursor=pointer]
+    - generic [ref=e639]:
+      - generic [ref=e640]:
+        - link [ref=e643] [cursor=pointer]:
+          - /url: /@thepiyushmalhotra?source=post_page---post_author_info--3618d6c53783------------------------------------------
+          - img "Piyush Malhotra" [ref=e645]
+        - generic [ref=e648]:
+          - link [ref=e649] [cursor=pointer]:
+            - /url: /@thepiyushmalhotra?source=post_page---post_author_info--3618d6c53783------------------------------------------
+            - heading "Written by Piyush Malhotra" [level=2] [ref=e650]
+          - generic [ref=e651]:
+            - link "109 followers" [ref=e654] [cursor=pointer]:
+              - /url: /@thepiyushmalhotra/followers?source=post_page---post_author_info--3618d6c53783------------------------------------------
+            - generic [ref=e655]:
+              - generic [aria-hidden] [ref=e656]: ·
+              - link "28 following" [ref=e657] [cursor=pointer]:
+                - /url: /@thepiyushmalhotra/following?source=post_page---post_author_info--3618d6c53783------------------------------------------
+          - paragraph [ref=e659]: Developer, Digital Artist, and a Blogger in Permanent Beta. I also like Anime and Games 🎮
+      - generic [ref=e660]:
+        - link [ref=e663] [cursor=pointer]:
+          - /url: /design-bootcamp?source=post_page---post_publication_info--3618d6c53783------------------------------------------
+          - img "Bootcamp" [ref=e665]
+        - generic [ref=e668]:
+          - link [ref=e669] [cursor=pointer]:
+            - /url: /design-bootcamp?source=post_page---post_publication_info--3618d6c53783------------------------------------------
+            - heading "Published in Bootcamp" [level=2] [ref=e670]
+          - generic [ref=e671]:
+            - link "115K followers" [ref=e674] [cursor=pointer]:
+              - /url: /design-bootcamp/followers?source=post_page---post_publication_info--3618d6c53783------------------------------------------
+            - generic [ref=e675]:
+              - generic [aria-hidden] [ref=e676]: ·
+              - link "Last published 14 hours ago" [ref=e677] [cursor=pointer]:
+                - /url: /design-bootcamp/design-is-dead-for-the-thirty-seventh-time-this-year-d22747ca021c?source=post_page---post_publication_info--3618d6c53783------------------------------------------
+          - paragraph [ref=e679]:
+            - text: "From idea to product, one lesson at a time. To submit your story:"
+            - link "https://tinyurl.com/bootspub1" [ref=e680] [cursor=pointer]:
+              - /url: https://tinyurl.com/bootspub1
+    - generic [ref=e742]:
+      - link [ref=e744] [cursor=pointer]:
+        - /url: https://help.medium.com/hc/en-us?source=post_page-----3618d6c53783------------------------------------------
+        - paragraph [ref=e745]: Help
+      - link [ref=e747] [cursor=pointer]:
+        - /url: https://status.medium.com/?source=post_page-----3618d6c53783------------------------------------------
+        - paragraph [ref=e748]: Status
+      - link [ref=e750] [cursor=pointer]:
+        - /url: /about?autoplay=1&source=post_page-----3618d6c53783------------------------------------------
+        - paragraph [ref=e751]: About
+      - link [ref=e753] [cursor=pointer]:
+        - /url: /jobs-at-medium/work-at-medium-959d1a85284e?source=post_page-----3618d6c53783------------------------------------------
+        - paragraph [ref=e754]: Careers
+      - link [ref=e756] [cursor=pointer]:
+        - /url: /@MediumStaff/medium-press-kit-ebf013f55256?source=post_page-----3618d6c53783------------------------------------------
+        - paragraph [ref=e757]: Press
+      - link [ref=e759] [cursor=pointer]:
+        - /url: https://blog.medium.com/?source=post_page-----3618d6c53783------------------------------------------
+        - paragraph [ref=e760]: Blog
+      - link [ref=e762] [cursor=pointer]:
+        - /url: /store
+        - paragraph [ref=e763]: Store
+      - link [ref=e765] [cursor=pointer]:
+        - /url: https://policy.medium.com/medium-privacy-policy-f03bf92035c9?source=post_page-----3618d6c53783------------------------------------------
+        - paragraph [ref=e766]: Privacy
+      - link [ref=e768] [cursor=pointer]:
+        - /url: https://policy.medium.com/medium-rules-30e5502c4eb4?source=post_page-----3618d6c53783------------------------------------------
+        - paragraph [ref=e769]: Rules
+      - link [ref=e771] [cursor=pointer]:
+        - /url: https://policy.medium.com/medium-terms-of-service-9db0094a1e0f?source=post_page-----3618d6c53783------------------------------------------
+        - paragraph [ref=e772]: Terms
+      - link [ref=e774] [cursor=pointer]:
+        - /url: https://speechify.com/medium?source=post_page-----3618d6c53783------------------------------------------
+        - paragraph [ref=e775]: Text to speech

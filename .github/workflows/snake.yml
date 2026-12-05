@@ -1,0 +1,40 @@
+name: Generate Contribution Snake Animation
+
+on:
+  schedule:
+    - cron: "0 0 * * *"  # Daily at 00:00 UTC
+  workflow_dispatch:  # Allow manual trigger
+
+permissions:
+  contents: write  # Required to push to output branch
+
+jobs:
+  build:
+    name: Generate Snake SVG
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate Snake Animation (Light Theme)
+        uses: Platane/snk@v3
+        with:
+          github_user_name: PrathamBaraskar
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+
+      - name: Generate Snake Animation (Dark Theme)
+        uses: Platane/snk@v3
+        with:
+          github_user_name: PrathamBaraskar
+          palette: github-dark
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg
+
+      - name: Deploy to Output Branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          fqdn: ${{ github.repository_owner }}.github.io
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
