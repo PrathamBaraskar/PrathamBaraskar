@@ -29,21 +29,90 @@
 
 ## 🧾 About Me
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2000&pause=500&color=00D4FF&center=true&vCenter=true&width=500&lines=config.user.profile.load()...;Parsing%20YAML%20configuration...;Profile%20loaded%20successfully%20✓" alt="Loading Profile"/>
+</p>
+
+<table>
+<tr>
+<td width="35%" valign="top" align="center">
+
+### 👤 Profile
+<p align="center">
+  <img src="https://github.com/PrathamBaraskar.png" alt="Pratham Baraskar" width="120" height="120" style="border-radius: 50%; border: 3px solid #00D4FF;"/>
+</p>
+
+<p align="center">
+  <strong style="font-size: 1.2em;">Pratham Baraskar</strong><br/>
+  <span style="color: #00D4FF; font-weight: 600;">AI Engineer</span>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/📍-Mumbai%2C%20India-orange?style=flat-square" alt="Location"/>
+  <img src="https://img.shields.io/badge/🎓-B.Tech%20AI%26DS-blue?style=flat-square" alt="Education"/>
+  <img src="https://img.shields.io/badge/CGPA-7.94%2F10-brightgreen?style=flat-square" alt="CGPA"/>
+</p>
+
+</td>
+<td width="65%" valign="top">
+
+### ⚙️ Configuration
 ```yaml
-name: "Pratham Baraskar"
-role: "AI Engineer"
-location: "Mumbai, Maharashtra, India"
-education: "B.Tech in AI & Data Science (CGPA: 7.94/10)"
-college: "Shah and Anchor Kutchhi Engineering College"
-graduation: "2022 - 2026"
-currently_building: "Agentic AI systems with tool-calling & RAG"
+# ~/.config/pratham/profile.yaml
+identity:
+  name: "Pratham Baraskar"
+  handle: "@PrathamBaraskar"
+  role: "AI Engineer"
+  status: "🟢 Open to Work"
+  location: "Mumbai, Maharashtra, India"
+  timezone: "UTC+5:30"
+
+education:
+  degree: "B.Tech in AI & Data Science"
+  institute: "Shah & Anchor Kutchhi Engineering College"
+  graduation: "2022-2026"
+  cgpa: "7.94/10"
+
+current_focus:
+  - "Agentic AI Systems (LangGraph + Tool Calling)"
+  - "RAG Pipelines (ChromaDB, FAISS, MistralAI)"
+  - "Multi-Modal Computer Vision (PyTorch, OpenCV)"
+
 research_interests:
   - "Multi-modal Face Anti-Spoofing"
   - "Retrieval-Augmented Generation"
-  - "Agentic Workflows"
-  - "LLM Applications"
-fun_fact: "Published IEEE paper on two-stage cascading framework for face anti-spoofing"
+  - "Agentic Workflows & LLM Applications"
+  - "Efficient Model Deployment"
+
+achievements:
+  - "📄 IEEE Published: Two-Stage Cascade Face Anti-Spoofing"
+  - "🏆 6× Certified: ML, Data Science, Python, SQL, Viz"
+  - "🐍 300+ Day GitHub Streak"
+  - "🚀 3 Production AI Projects Shipped"
+
+contact:
+  email: "prathambaraskar1234@gmail.com"
+  linkedin: "linkedin.com/in/prathambaraskar"
+  github: "github.com/PrathamBaraskar"
+  response_time: "< 24 hours"
 ```
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🟢%20Status-Open%20to%20Work-brightgreen?style=for-the-badge&logo=github&logoColor=white" alt="Open to Work"/>
+  <img src="https://img.shields.io/badge/💬%20Response-%3C24h-00D4FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Response Time"/>
+  <img src="https://img.shields.io/badge/☕%20Coffee%20Chat-Available-FF6B6B?style=for-the-badge&logo=calendly&logoColor=white" alt="Coffee Chat"/>
+  <img src="https://img.shields.io/badge/🤝%20Collaboration-Welcome-purple?style=for-the-badge&logo=handshake&logoColor=white" alt="Collaboration"/>
+</p>
+
+<div align="center">
+
+**💡 Fun Fact** • Published IEEE paper on two-stage cascading framework for face anti-spoofing (EER <5%)
+
+</div>
 
 ---
 
