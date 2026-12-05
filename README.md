@@ -47,54 +47,233 @@ fun_fact: "Published IEEE paper on two-stage cascading framework for face anti-s
 
 ---
 
-## 🚀 **Featured Projects**
+## 🟢 Live Status
 
-### 🤖 [Agentic AI Assistant](https://github.com/PrathamBaraskar/agentic-assistant)
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge&logo=github&logoColor=white" alt="Open to Work"/>
+  <img src="https://img.shields.io/badge/Activity-Active%20Contributor-blue?style=for-the-badge&logo=git&logoColor=white" alt="Active Contributor"/>
+  <img src="https://img.shields.io/badge/📍-Mumbai%2C%20India-orange?style=for-the-badge&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Role-AI%20Engineer-purple?style=for-the-badge&logoColor=white" alt="Role"/>
+  <img src="https://img.shields.io/badge/Response%20Time-%3C%2024h-00D4FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Response Time"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 Agentic AI Assistant
 > **A professional AI workspace combining conversational intelligence, document understanding, and real-time tool capabilities.**
 
-| Stack | Details |
-|-------|---------|
-| **Agent Framework** | LangGraph `create_agent` with structured tool-use |
-| **LLM** | Groq `openai/gpt-oss-120b` (ultra-fast inference) |
-| **RAG Pipeline** | FAISS + HuggingFace/Google embeddings + MMR retrieval |
-| **Tools** | Calculator (AST-safe), Date, Web Search (DDGS), Weather (Open-Meteo) |
-| **UI** | Streamlit with personas, streaming, export (TXT/JSON/MD) |
+<p align="center">
+  <img src="https://img.shields.io/github/stars/PrathamBaraskar/agentic-assistant?style=for-the-badge&logo=github" alt="Stars"/>
+  <img src="https://img.shields.io/github/forks/PrathamBaraskar/agentic-assistant?style=for-the-badge&logo=github" alt="Forks"/>
+  <img src="https://img.shields.io/github/last-commit/PrathamBaraskar/agentic-assistant?style=for-the-badge&logo=git" alt="Last Commit"/>
+  <img src="https://img.shields.io/github/license/PrathamBaraskar/agentic-assistant?style=for-the-badge" alt="License"/>
+  <img src="https://img.shields.io/github/issues/PrathamBaraskar/agentic-assistant?style=for-the-badge&logo=github" alt="Issues"/>
+</p>
 
-**Highlights:** 5 personas, multi-format document RAG, real-time streaming, production patterns
+<table>
+<tr>
+<td width="60%" valign="top">
+
+**Live Demo**
+<p align="center">
+  <img src="assets/gifs/agentic_assistant.gif" alt="Agentic AI Assistant Demo" width="100%" max-width="600px"/>
+</p>
+
+</td>
+<td width="40%" valign="top">
+
+**Architecture**
+```mermaid
+flowchart TB
+    subgraph UI[Streamlit Frontend]
+        A[Chat Interface]
+        B[File Upload]
+        C[Persona Selector]
+        D[Export Controls]
+    end
+    
+    subgraph AGENT[LangGraph Agent]
+        E[System Prompt + Persona]
+        F[Tool Registry]
+        G[Agent Executor]
+    end
+    
+    subgraph TOOLS[Custom Tools]
+        H[Calculator - AST Safe]
+        I[Date Tool]
+        J[Web Search - DDGS]
+        K[Weather - OpenMeteo]
+    end
+    
+    subgraph RAG[RAG Pipeline]
+        L[Multi-format Loader]
+        M[Recursive Splitter]
+        N[Embeddings HF/Google]
+        O[FAISS Vector Store]
+        P[MMR Retriever]
+    end
+    
+    subgraph LLM[LLM Provider]
+        Q[Groq: gpt-oss-120b]
+    end
+    
+    A --> G
+    B --> L
+    L --> M --> N --> O --> P
+    P --> G
+    F --> H & I & J & K
+    G --> Q
+    Q --> G
+    G --> A
+```
+
+</td>
+</tr>
+</table>
+
+**Tech Stack:** `LangGraph` `LangChain` `Groq` `FAISS` `Streamlit` `Python` `HuggingFace` `DDGS` `OpenMeteo`
+
+**Highlights:** 5 personas • Multi-format RAG (PDF, DOCX, CSV, XLSX) • Real-time streaming • AST-safe calculator • Production error handling
+
+**Links:** [Repository](https://github.com/PrathamBaraskar/agentic-assistant) • [Demo](https://github.com/PrathamBaraskar/agentic-assistant#-usage-examples)
 
 ---
 
-### 📚 [Basic RAG System](https://github.com/PrathamBaraskar/basic_rag_system)
+### 📚 Basic RAG System
 > **High-performance Retrieval-Augmented Generation system transforming static documents into interactive knowledge bases.**
 
-| Stack | Details |
-|-------|---------|
-| **Vector Store** | ChromaDB with persistent storage |
-| **Embeddings** | MistralAI (high-quality semantic embeddings) |
-| **LLM** | OpenRouter (access to multiple SOTA models) |
-| **Retrieval** | MMR (Maximal Marginal Relevance) for diverse results |
-| **Frontend** | Modern web interface + FastAPI backend |
+<p align="center">
+  <img src="https://img.shields.io/github/stars/PrathamBaraskar/basic_rag_system?style=for-the-badge&logo=github" alt="Stars"/>
+  <img src="https://img.shields.io/github/forks/PrathamBaraskar/basic_rag_system?style=for-the-badge&logo=github" alt="Forks"/>
+  <img src="https://img.shields.io/github/last-commit/PrathamBaraskar/basic_rag_system?style=for-the-badge&logo=git" alt="Last Commit"/>
+  <img src="https://img.shields.io/github/license/PrathamBaraskar/basic_rag_system?style=for-the-badge" alt="License"/>
+  <img src="https://img.shields.io/github/issues/PrathamBaraskar/basic_rag_system?style=for-the-badge&logo=github" alt="Issues"/>
+</p>
 
-**Highlights:** Source-cited answers, PDF ingestion pipeline, live demo deployed
+<table>
+<tr>
+<td width="60%" valign="top">
+
+**Live Demo**
+<p align="center">
+  <img src="assets/gifs/basic_rag_system.gif" alt="Basic RAG System Demo" width="100%" max-width="600px"/>
+</p>
+
+</td>
+<td width="40%" valign="top">
+
+**Architecture**
+```mermaid
+flowchart LR
+    subgraph INGEST[Ingestion Pipeline]
+        A[PDF Documents] --> B[PyPDFLoader]
+        B --> C[RecursiveCharacterTextSplitter]
+        C --> D[MistralAI Embeddings]
+        D --> E[ChromaDB Vector Store]
+    end
+    
+    subgraph QUERY[Query Pipeline]
+        F[User Query] --> G[MMR Retriever]
+        E --> G
+        G --> H[Prompt Template]
+        H --> I[OpenRouter LLM]
+        I --> J[Response + Citations]
+    end
+    
+    style INGEST fill:#1e1e2e,stroke:#00D4FF
+    style QUERY fill:#1e1e2e,stroke:#00D4FF
+```
+
+</td>
+</tr>
+</table>
+
+**Tech Stack:** `ChromaDB` `MistralAI` `OpenRouter` `Python` `FastAPI` `MMR` `LangChain`
+
+**Highlights:** Source-cited answers • PDF ingestion pipeline • MMR for diverse retrieval • Live demo deployed • Persistent vector storage
+
+**Links:** [Repository](https://github.com/PrathamBaraskar/basic_rag_system) • [Live Demo](https://prathambaraskar.github.io/basic_rag_system/)
 
 ---
 
-### 🔐 [Multimodal Face Anti-Spoofing Fusion](https://github.com/PrathamBaraskar/face-anti-spoofing-fusion)
+### 🔐 Multimodal Face Anti-Spoofing Fusion
 > **Production-grade multi-modal face anti-spoofing with two-stage cascade architecture for secure e-KYC identity verification.**
 
-| Stack | Details |
-|-------|---------|
-| **Stage 1** | 5 Unimodal Detectors: RGB (EfficientNet-B4), Depth (ResNet-50), IR (MobileNetV3), rPPG (1D CNN), Deepfake (Xception+DCT) |
-| **Stage 2** | Cross-Modal Attention Fusion (8-head MHA, 256-dim) |
-| **Cascade** | Early rejection (40-60% compute savings) + timeout guard |
-| **Identity** | DeepFace Facenet embeddings + cosine matching |
-| **Demo** | 4-page Streamlit e-KYC portal + OpenCV real-time |
+<p align="center">
+  <img src="https://img.shields.io/github/stars/PrathamBaraskar/face-anti-spoofing-fusion?style=for-the-badge&logo=github" alt="Stars"/>
+  <img src="https://img.shields.io/github/forks/PrathamBaraskar/face-anti-spoofing-fusion?style=for-the-badge&logo=github" alt="Forks"/>
+  <img src="https://img.shields.io/github/last-commit/PrathamBaraskar/face-anti-spoofing-fusion?style=for-the-badge&logo=git" alt="Last Commit"/>
+  <img src="https://img.shields.io/github/license/PrathamBaraskar/face-anti-spoofing-fusion?style=for-the-badge" alt="License"/>
+  <img src="https://img.shields.io/github/issues/PrathamBaraskar/face-anti-spoofing-fusion?style=for-the-badge&logo=github" alt="Issues"/>
+</p>
 
-**Highlights:** EER <5%, APCER/BPCER metrics, IEEE published, real-time inference
+<table>
+<tr>
+<td width="60%" valign="top">
+
+**Live Demo**
+<p align="center">
+  <img src="assets/gifs/face_anti_spoofing.gif" alt="Face Anti-Spoofing Demo" width="100%" max-width="600px"/>
+</p>
+
+</td>
+<td width="40%" valign="top">
+
+**Architecture**
+```mermaid
+flowchart TB
+    subgraph INPUT[Input Modalities]
+        RGB[RGB Frame 224×224×3]
+        DEP[Depth Map 224×224×1]
+        IR[IR Frame 224×224×1]
+        RPPG[rPPG Signal 1×30]
+        DF[Deepfake Video 299×299×3]
+    end
+    
+    subgraph S1[Stage 1: Unimodal Detectors]
+        RGB --> M1[EfficientNet-B4]
+        DEP --> M2[ResNet-50 1-ch]
+        IR --> M3[MobileNetV3-Large 1-ch]
+        RPPG --> M4[1D Temporal CNN]
+        DF --> M5[Xception + DCT]
+    end
+    
+    subgraph CASCADE[Cascade Controller]
+        M1 & M2 & M3 & M4 --> ER{Early Reject?}
+        ER -->|YES| OUT[SPOOF]
+        ER -->|NO| TO{Timeout 8s?}
+        TO -->|YES| OUT2[MANUAL_REVIEW]
+        TO -->|NO| S2
+    end
+    
+    subgraph S2[Stage 2: Fusion]
+        M5 --> PROJ[Projection 512→256]
+        M1 & M2 & M3 & M4 --> PROJ
+        PROJ --> MHA[Multi-Head Attention 8×256]
+        MHA --> ATTN[Attention Weights]
+        ATTN --> CLF[MLP Classifier]
+        CLF --> THRESH{Dual Threshold}
+        THRESH -->|Real <0.3| REAL[✅ REAL]
+        THRESH -->|Spoof >0.7| SPOOF[🚫 SPOOF]
+        THRESH -->|Else| REVIEW[⚠️ REVIEW]
+    end
+```
+
+</td>
+</tr>
+</table>
+
+**Tech Stack:** `PyTorch` `EfficientNet-B4` `ResNet-50` `MobileNetV3` `Xception` `OpenCV` `DeepFace` `Streamlit` `MiDaS`
+
+**Highlights:** EER <5% • 40-60% compute savings via cascade • IEEE published • Real-time inference • 4-page e-KYC portal • Cross-modal attention fusion
+
+**Links:** [Repository](https://github.com/PrathamBaraskar/face-anti-spoofing-fusion) • [IEEE Paper](https://ieeexplore.ieee.org/document/11794238)
 
 ---
 
-## 🛠 **Tech Stack & Tools**
+## 🛠 Tech Stack & Tools
 
 ### **Generative AI & LLMs**
 <p align="left">
@@ -104,13 +283,16 @@ fun_fact: "Published IEEE paper on two-stage cascading framework for face anti-s
   <img src="assets/logos/langgraph.png" alt="LangGraph" width="45" height="45"/>
   <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" width="45" height="45"/>
   <img src="https://groq.com/wp-content/uploads/2024/03/Groq_Logo_Secondary_DarkBG.png" alt="Groq" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/openai/openai-original.svg" alt="OpenAI" width="45" height="45"/>
+  <img src="https://mistral.ai/favicon.ico" alt="Mistral AI" width="45" height="45"/>
 </p>
 
 ### **Vector Search & Databases**
 <p align="left">
   <img src="assets/logos/chromadb.png" alt="ChromaDB" width="45" height="45"/>
   <img src="assets/logos/faiss.png" alt="FAISS" width="45" height="45"/>
-  <img src="https://mistral.ai/favicon.ico" alt="Mistral AI" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" width="45" height="45"/>
 </p>
 
 ### **Backend & Deployment**
@@ -119,6 +301,8 @@ fun_fact: "Published IEEE paper on two-stage cascading framework for face anti-s
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" alt="Streamlit" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/>
 </p>
 
 ### **Computer Vision & Data**
@@ -127,37 +311,53 @@ fun_fact: "Published IEEE paper on two-stage cascading framework for face anti-s
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="45" height="45"/>
+</p>
+
+### **Certifications**
+<p align="center">
+  <img src="https://img.shields.io/badge/Python%20Data%20Science%20AI-Certified-blue?style=for-the-badge&logo=python" alt="Python Data Science AI"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning%20Python-Certified-green?style=for-the-badge&logo=tensorflow" alt="Machine Learning Python"/>
+  <img src="https://img.shields.io/badge/Data%20Analysis%20Python-Certified-orange?style=for-the-badge&logo=pandas" alt="Data Analysis Python"/>
+  <img src="https://img.shields.io/badge/Data%20Visualization%20Python-Certified-red?style=for-the-badge&logo=matplotlib" alt="Data Visualization Python"/>
+  <img src="https://img.shields.io/badge/Databases%20SQL%20Python-Certified-purple?style=for-the-badge&logo=postgresql" alt="Databases SQL Python"/>
+  <img src="https://img.shields.io/badge/Python%20Project%20Data%20Science-Certified-teal?style=for-the-badge&logo=github" alt="Python Project Data Science"/>
 </p>
 
 ---
 
-## 📊 **GitHub Analytics**
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PrathamBaraskar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrathamBaraskar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=PrathamBaraskar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00D4FF&text_color=ffffff&icon_color=00D4FF" alt="GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrathamBaraskar&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&bg_color=0d1117&title_color=00D4FF&text_color=ffffff" alt="Top Languages" height="180"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PrathamBaraskar&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
-  <!-- WakaTime requires API key configuration - not displayed until configured -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PrathamBaraskar&theme=tokyonight&hide_border=true&background=0d1117&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="GitHub Streak" height="180"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PrathamBaraskar&theme=tokyonight&bg_color=0d1117&color=00D4FF&line=00D4FF&point=ffffff&area=true&hide_border=true" alt="Activity Graph" height="180"/>
 </p>
 
 ---
 
-## 🐍 **Contribution Snake Game**
+## 🐍 Contribution Snake Game
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrathamBaraskar/PrathamBaraskar/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PrathamBaraskar/PrathamBaraskar/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/PrathamBaraskar/PrathamBaraskar/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%">
+    <img src="https://raw.githubusercontent.com/PrathamBaraskar/PrathamBaraskar/output/github-contribution-grid-snake.svg" alt="Snake Animation" width="100%" style="max-width: 100%; height: auto;"/>
   </picture>
+</p>
+
+<p align="center">
+  <sub>🐍 Snake travels through actual contribution grid • Updates daily via GitHub Actions</sub>
 </p>
 
 ---
 
-## 📈 **Profile Views & Activity**
+## 📈 Profile Views & Activity
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=PrathamBaraskar&color=00D4FF&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
@@ -167,9 +367,17 @@ fun_fact: "Published IEEE paper on two-stage cascading framework for face anti-s
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PrathamBaraskar&theme=tokyonight" alt="Profile Details"/>
 </p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PrathamBaraskar&theme=tokyonight" alt="Repos per Language"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PrathamBaraskar&theme=tokyonight" alt="Most Commit Language"/>
+</p>
+
 ---
 
-## 📬 **Let's Connect**
+## 📬 Let's Connect
 
 <p align="center">
   <strong>Open to:</strong> AI Engineering roles | Research collaborations | Open source contributions
@@ -181,6 +389,9 @@ fun_fact: "Published IEEE paper on two-stage cascading framework for face anti-s
   </a>
   <a href="mailto:prathambaraskar1234@gmail.com">
     <img src="https://img.shields.io/badge/Send%20me%20an-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send Email"/>
+  </a>
+  <a href="https://calendly.com/prathambaraskar/30min" target="_blank">
+    <img src="https://img.shields.io/badge/☕%20Coffee%20Chat-Schedule-00D4FF?style=for-the-badge&logo=calendly&logoColor=white" alt="Coffee Chat"/>
   </a>
 </p>
 
@@ -194,3 +405,14 @@ fun_fact: "Published IEEE paper on two-stage cascading framework for face anti-s
   <sub>Built with ❤️ using <a href="https://github.com/PrathamBaraskar">GitHub</a> • 
   Inspired by <a href="https://medium.com/design-bootcamp/how-to-design-an-attractive-github-profile-readme-3618d6c53783">Piyush Malhotra's design guide</a></sub>
 </p>
+
+<!-- 
+  🎯 Recruiter Quick-Scan Checklist:
+  ✅ 3 shipped AI projects with live demos
+  ✅ Architecture diagrams for each
+  ✅ Live badges showing activity
+  ✅ IEEE published research
+  ✅ 6 verified certifications
+  ✅ Daily commit activity (snake + streak)
+  ✅ Open to work + fast response time
+-->
