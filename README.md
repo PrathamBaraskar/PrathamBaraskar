@@ -29,15 +29,21 @@
 
 ## 🧾 About Me
 
-> **`name:`** Pratham Baraskar  
-> **`role:`** AI Engineer  
-> **`location:`** Mumbai, Maharashtra, India  
-> **`education:`** B.Tech in AI & Data Science (CGPA: 7.94/10)  
-> **`college:`** Shah & Anchor Kutchhi Engineering College  
-> **`graduation:`** 2022–2026  
-> **`currently_building:`** Agentic AI systems with tool-calling & RAG  
-> **`research_interests:`** Multi-modal Face Anti-Spoofing · Retrieval-Augmented Generation · Agentic Workflows · LLM Applications  
-> **`key_achievement:`** IEEE Published — Two-Stage Cascade Face Anti-Spoofing (EER <5%)
+**Pratham Baraskar**  
+`AI Engineer` · `Mumbai, India` · `Open to Work`
+
+**Education**  
+B.Tech in AI & Data Science — Shah & Anchor Kutchhi Engineering College (2022–2026)  
+CGPA: 7.94/10
+
+**Currently Building**  
+Agentic AI systems with tool-calling & RAG (LangGraph, Groq, FAISS)
+
+**Research Interests**  
+Multi-modal Face Anti-Spoofing · Retrieval-Augmented Generation · Agentic Workflows · LLM Applications
+
+**Key Achievement**  
+📄 IEEE Published — Two-Stage Cascade Face Anti-Spoofing (EER <5%)
 
 ---
 
