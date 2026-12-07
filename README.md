@@ -97,13 +97,7 @@ Multi-modal Face Anti-Spoofing · Retrieval-Augmented Generation · Agentic Work
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PrathamBaraskar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00D4FF&text_color=ffffff&icon_color=00D4FF" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrathamBaraskar&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&bg_color=0d1117&title_color=00D4FF&text_color=ffffff" alt="Top Languages" height="180"/>
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=PrathamBaraskar&theme=tokyonight&hide_border=true&background=0d1117&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" alt="GitHub Streak" height="180"/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PrathamBaraskar&theme=tokyonight&bg_color=0d1117&color=00D4FF&line=00D4FF&point=ffffff&area=true&hide_border=true" alt="Activity Graph" height="180"/>
 </p>
 
 ---
