@@ -102,6 +102,39 @@ Multi-modal Face Anti-Spoofing · Retrieval-Augmented Generation · Agentic Work
 
 ---
 
+## 🧠 Core Skills
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge&logo=openai&logoColor=white" alt="LLMs"/>
+  <img src="https://img.shields.io/badge/Prompt_Engineering-FF9F00?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering"/>
+  <img src="https://img.shields.io/badge/RAG-00D4FF?style=for-the-badge&logo=langchain&logoColor=white" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-8A2BE2?style=for-the-badge&logo=langchain&logoColor=white" alt="Agentic AI"/>
+  <img src="https://img.shields.io/badge/Semantic_Search-4B0082?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Semantic Search"/>
+  <img src="https://img.shields.io/badge/Multi--Modal_Learning-FF1493?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Multi-Modal Learning"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Embeddings-00BFFF?style=for-the-badge&logo=huggingface&logoColor=white" alt="Embeddings"/>
+  <img src="https://img.shields.io/badge/Vector_Databases-4CAF50?style=for-the-badge&logo=chromadb&logoColor=white" alt="Vector Databases"/>
+  <img src="https://img.shields.io/badge/MMR_Retrieval-FF8C00?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="MMR Retrieval"/>
+  <img src="https://img.shields.io/badge/Tool_Calling-9C27B0?style=for-the-badge&logo=langchain&logoColor=white" alt="Tool Calling"/>
+  <img src="https://img.shields.io/badge/API_Integration-2196F3?style=for-the-badge&logo=postman&logoColor=white" alt="API Integration"/>
+  <img src="https://img.shields.io/badge/MLOps-326CE5?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLOps"/>
+</p>
+
+---
+
 ## 🐍 Contribution Snake Game
 
 <p align="center">
